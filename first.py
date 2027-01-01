@@ -33,3 +33,23 @@ e=range(8)
 print(list(e))
 
 print(tuple(e))
+
+x=-3255522j
+print(type(x))
+
+y= """   i am nevin k mathew\ni will be a ai \"research scientist\" in google deepmind\tone day"""
+print(y)
+
+print(f[-1:])
+print(f.upper())
+print(y.strip())
+
+print(f+" "+a)
+
+print(f"the age is {s:2f}")
+
+print(f.isalpha())
+h="Nevin"
+print(h.swapcase())
+l="10"
+print(l.zfill(10))
